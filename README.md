@@ -112,3 +112,9 @@ Freelance Software & Systems Developer | Technical Writer
 ## 📚 License
 
 This project is licensed under the MIT License – see the `LICENSE` file for details.
+
+## Запуск
+- Тесты: `python3 -m unittest discover -s tests -v`
+- Docker: `docker build -t student-app:test . && docker run -d -p 127.0.0.1:18080:8080 student-app:test`
+- Ansible: `ansible-playbook ansible/deploy.yml -e image_name=student-app:test -e app_port=18080`
+- Сервис: http://127.0.0.1:18080/health
